@@ -173,10 +173,10 @@ p:last-child {
    TOP ANNOUNCEMENT BAR
    ========================================================================== */
 .announcement-bar {
-  background: #0E0E0E;
-  border-bottom: 1px solid rgba(198, 166, 100, 0.2);
-  padding: 8px 16px;
-  font-size: 0.75rem; /* 12px */
+  background: #0B0B0B;
+  border-bottom: 1px solid rgba(198, 166, 100, 0.12);
+  padding: 7px 16px;
+  font-size: 0.72rem;
   text-align: center;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -200,7 +200,7 @@ p:last-child {
   background-color: var(--bg-glass);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--gold-border);
+  border-bottom: 1px solid rgba(198, 166, 100, 0.12);
   transition: var(--transition-smooth);
 }
 
@@ -446,13 +446,13 @@ p:last-child {
    ========================================================================== */
 .hero-fullscreen-section {
   position: relative;
-  min-height: 85vh;
+  min-height: calc(100vh - 110px);
   display: flex;
   flex-direction: column;
   justify-content: center;
   overflow: hidden;
   border-bottom: 1px solid var(--gold-border);
-  padding: 80px 0 60px;
+  padding: 56px 0 48px;
 }
 
 /* Full-bleed Background Media Container */

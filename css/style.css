@@ -208,10 +208,10 @@ p:last-child {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 76px;
+  height: 82px;
 }
 
-/* Brand Wordmark */
+/* Brand Wordmark & Official Logo */
 .brand-link {
   display: flex;
   align-items: center;
@@ -220,12 +220,24 @@ p:last-child {
   color: var(--text-white);
 }
 
-.brand-emblem-svg,
-.brand-emblem-img {
-  width: 38px;
-  height: 38px;
+.brand-logo-header {
+  height: 58px;
+  width: auto;
+  display: block;
   object-fit: contain;
-  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.brand-link:hover .brand-logo-header {
+  transform: scale(1.03);
+}
+
+.brand-logo-footer {
+  height: 76px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+  margin-bottom: 14px;
 }
 
 .brand-wordmark {
@@ -1132,6 +1144,14 @@ p:last-child {
 }
 
 @media (max-width: 768px) {
+  .header-inner {
+    height: 70px;
+  }
+
+  .brand-logo-header {
+    height: 48px;
+  }
+
   .desktop-nav {
     display: none;
   }

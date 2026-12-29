@@ -370,15 +370,17 @@ p:last-child {
 .mobile-nav-drawer {
   display: none;
   position: fixed;
-  top: 76px;
+  top: 0;
   left: 0;
   width: 100%;
-  height: calc(100vh - 76px);
-  background-color: #0C0C0C;
-  border-top: 1px solid var(--gold-border);
-  padding: 28px 24px;
+  height: 100vh;
+  background-color: rgba(10, 10, 10, 0.98);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  padding: 136px 24px 36px;
   flex-direction: column;
   z-index: 999;
+  overflow-y: auto;
 }
 
 .mobile-nav-drawer.open {
@@ -1182,9 +1184,9 @@ p:last-child {
   .hero-backdrop-overlay {
     background: linear-gradient(180deg, 
       rgba(8, 8, 8, 0.94) 0%, 
-      rgba(8, 8, 8, 0.82) 50%, 
-      rgba(8, 8, 8, 0.35) 75%, 
-      rgba(8, 8, 8, 0.95) 100%
+      rgba(8, 8, 8, 0.88) 55%, 
+      rgba(8, 8, 8, 0.72) 80%, 
+      rgba(8, 8, 8, 0.96) 100%
     );
   }
 

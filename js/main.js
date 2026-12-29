@@ -121,32 +121,28 @@ function initSizeSelectors() {
 }
 
 /**
- * Full-Bleed Background Hero Slideshow Controller
- * Synchronizes background widescreen slides with timeline pills & prices
+ * 3D Hero Bottle Showcase Controller
+ * Cycles smoothly through all 10 real AROMA HOUSE bottles with 3D entrance
  */
 function initFullscreenHeroSlideshow() {
-  const slides = document.querySelectorAll('.hero-bg-slide');
+  const slides = document.querySelectorAll('.hero-3d-bottle, .hero-bg-slide');
   const pills = document.querySelectorAll('.slide-pill-trigger');
   const titleDisplay = document.getElementById('hero-active-title');
   const priceDisplay = document.getElementById('hero-active-price');
   const heroSection = document.querySelector('.hero-fullscreen-section');
 
-  if (!slides.length || !pills.length) return;
+  if (!slides.length) return;
 
   let currentIdx = 0;
   let slideTimer = null;
-  const slideInterval = 4500; // 4.5 seconds per fragrance slide
+  const slideInterval = 3500; // 3.5 seconds per bottle
 
   function goToSlide(targetIdx) {
     if (targetIdx < 0 || targetIdx >= slides.length) return;
     currentIdx = targetIdx;
 
     slides.forEach((slide, idx) => {
-      if (idx === currentIdx) {
-        slide.classList.add('active');
-      } else {
-        slide.classList.remove('active');
-      }
+      slide.classList.toggle('active', idx === currentIdx);
     });
 
     pills.forEach((pill, idx) => {
@@ -155,13 +151,12 @@ function initFullscreenHeroSlideshow() {
       pill.setAttribute('aria-selected', String(isCurrent));
     });
 
+    const activeSlide = slides[currentIdx];
     const activePill = pills[currentIdx];
-    if (activePill) {
-      const name = activePill.getAttribute('data-name');
-      const price = activePill.getAttribute('data-price');
-      if (titleDisplay && name) titleDisplay.textContent = name;
-      if (priceDisplay && price) priceDisplay.textContent = price;
-    }
+    const name = (activeSlide && activeSlide.getAttribute('data-name')) || (activePill && activePill.getAttribute('data-name'));
+    const price = (activeSlide && activeSlide.getAttribute('data-price')) || (activePill && activePill.getAttribute('data-price'));
+    if (titleDisplay && name) titleDisplay.textContent = name;
+    if (priceDisplay && price) priceDisplay.textContent = price;
   }
 
   function startTimer() {
@@ -179,7 +174,6 @@ function initFullscreenHeroSlideshow() {
     }
   }
 
-  // Clickable interactive pills
   pills.forEach((pill, idx) => {
     pill.addEventListener('click', () => {
       goToSlide(idx);
@@ -187,13 +181,11 @@ function initFullscreenHeroSlideshow() {
     });
   });
 
-  // Pause on hover
   if (heroSection) {
     heroSection.addEventListener('mouseenter', stopTimer);
     heroSection.addEventListener('mouseleave', startTimer);
   }
 
-  // Initialize auto-rotation
   startTimer();
 }
 

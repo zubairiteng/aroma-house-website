@@ -67,67 +67,59 @@
 
   <!-- Main Content -->
   <main id="main-content">
-    <!-- Hero Section: Full-Bleed Background Slideshow & Cinema Ambient Video -->
+    <!-- Hero Section: Balanced 3D Studio Showcase (Zero Clipping) -->
     <section class="hero-fullscreen-section" aria-label="AROMA HOUSE Hero Showcase">
-      <!-- Full-bleed Background Media Container (Spans Entire Hero Section) -->
-      <div class="hero-backdrop-container">
-        <!-- Crystal-Clear Fullscreen Slides for Real AROMA HOUSE Bottles -->
-        <img src="./assets/hero-slide-1.jpg" alt="Aroma Supreme - AROMA HOUSE" class="hero-bg-slide active" data-slide="0">
-        <img src="./assets/hero-slide-2.jpg" alt="Aroma Sacred - AROMA HOUSE" class="hero-bg-slide" data-slide="1">
-        <img src="./assets/hero-slide-3.jpg" alt="Aroma Silver Mist - AROMA HOUSE" class="hero-bg-slide" data-slide="2">
-        <img src="./assets/hero-slide-4.jpg" alt="Aroma Ispahan - AROMA HOUSE" class="hero-bg-slide" data-slide="3">
-        <img src="./assets/hero-slide-5.jpg" alt="Aroma Office Desire - AROMA HOUSE" class="hero-bg-slide" data-slide="4">
-
-        <!-- Ambient Video Shimmer Layer -->
-        <video class="hero-fullscreen-video" autoplay loop muted playsinline poster="./assets/hero-slide-1.jpg" aria-hidden="true">
-          <source src="./assets/hero-fullscreen-ambient.mp4" type="video/mp4">
-        </video>
-
-        <!-- Studio Vignette Gradient Overlay -->
-        <div class="hero-backdrop-overlay" aria-hidden="true"></div>
-      </div>
-
-      <!-- Foreground Content Layer -->
-      <div class="container hero-foreground-content">
-        <div class="hero-content-box">
-          <div class="overline-badge">
-            <span>✦</span> AROMA HOUSE <span>✦</span> ATTAR &amp; PERFUME
-          </div>
-          <h1 class="hero-headline">
-            The Essence of <br><span class="gold-gradient-text">Magnetic Attraction.</span>
-          </h1>
-          <p class="hero-subtext">
-            Crafted for commanding sillage and unforgettable presence. Experience our curated eleven-part fragrance collection in Concentrated Attar and Perfume with transparent Pakistani Rupee pricing.
-          </p>
-          <div class="hero-button-row">
-            <a href="./collection.html" class="btn btn-primary">Shop Collection &amp; Prices</a>
-            <a href="./about.html" class="btn btn-outline">Our Philosophy</a>
-          </div>
-
-          <!-- Compact Left-Aligned Fragrance Switcher (Never crosses over the bottle) -->
-          <div class="hero-compact-switcher" aria-label="AROMA HOUSE Fragrance Selector">
-            <div class="timeline-info-group">
-              <span class="timeline-info-label">Featured:</span>
-              <span class="timeline-active-name" id="hero-active-title">Aroma Supreme</span>
-              <span class="timeline-active-price" id="hero-active-price">Attar PKR 260 • Perfume PKR 340</span>
+      <div class="container">
+        <div class="hero-grid-3d">
+          <!-- Left Column: Brand Copy & Interactive Switcher -->
+          <div class="hero-content-box">
+            <div class="overline-badge">
+              <span>✦</span> AROMA HOUSE <span>✦</span> ATTAR &amp; PERFUME
             </div>
-            <div class="slide-nav-pills" role="tablist" aria-label="Select Fragrance Slide">
-              <button type="button" class="slide-pill-trigger active" role="tab" aria-selected="true" data-slide="0" data-name="Aroma Supreme" data-price="Attar PKR 260 • Perfume PKR 340">
-                01 Supreme
-              </button>
-              <button type="button" class="slide-pill-trigger" role="tab" aria-selected="false" data-slide="1" data-name="Aroma Sacred" data-price="Attar PKR 340 • Perfume PKR 360">
-                02 Sacred
-              </button>
-              <button type="button" class="slide-pill-trigger" role="tab" aria-selected="false" data-slide="2" data-name="Aroma Silver Mist" data-price="Attar PKR 290 • Perfume PKR 350">
-                03 Silver Mist
-              </button>
-              <button type="button" class="slide-pill-trigger" role="tab" aria-selected="false" data-slide="3" data-name="Aroma Ispahan" data-price="Attar PKR 510 • Perfume PKR 400">
-                04 Ispahan
-              </button>
-              <button type="button" class="slide-pill-trigger" role="tab" aria-selected="false" data-slide="4" data-name="Aroma Office Desire" data-price="Attar PKR 480 • Perfume PKR 400">
-                05 Office Desire
-              </button>
+            <h1 class="hero-headline">
+              The Essence of <br><span class="gold-gradient-text">Magnetic Attraction.</span>
+            </h1>
+            <p class="hero-subtext">
+              Crafted for commanding sillage and unforgettable presence. Experience our curated fragrance collection in Concentrated Attar and Perfume with transparent Pakistani Rupee pricing.
+            </p>
+            <div class="hero-button-row">
+              <a href="./collection.html" class="btn btn-primary">Shop Collection &amp; Prices</a>
+              <a href="./about.html" class="btn btn-outline">Our Philosophy</a>
             </div>
+
+            <!-- Compact Left-Aligned Fragrance Switcher -->
+            <div class="hero-compact-switcher" aria-label="AROMA HOUSE Fragrance Selector">
+              <div class="timeline-info-group">
+                <span class="timeline-info-label">Featured:</span>
+                <span class="timeline-active-name" id="hero-active-title">Aroma Supreme</span>
+                <span class="timeline-active-price" id="hero-active-price">Attar PKR 260 • Perfume PKR 340</span>
+              </div>
+              <div class="slide-nav-pills" role="tablist" aria-label="Select Fragrance Slide">
+                <button type="button" class="slide-pill-trigger active" role="tab" aria-selected="true" data-slide="0" data-name="Aroma Supreme" data-price="Attar PKR 260 • Perfume PKR 340">01 Supreme</button>
+                <button type="button" class="slide-pill-trigger" role="tab" aria-selected="false" data-slide="1" data-name="Aroma Sacred" data-price="Attar PKR 340 • Perfume PKR 360">02 Sacred</button>
+                <button type="button" class="slide-pill-trigger" role="tab" aria-selected="false" data-slide="2" data-name="Aroma Silver Mist" data-price="Attar PKR 290 • Perfume PKR 350">03 Silver Mist</button>
+                <button type="button" class="slide-pill-trigger" role="tab" aria-selected="false" data-slide="3" data-name="Aroma Ispahan" data-price="Attar PKR 510 • Perfume PKR 400">04 Ispahan</button>
+                <button type="button" class="slide-pill-trigger" role="tab" aria-selected="false" data-slide="4" data-name="Aroma Office Desire" data-price="Attar PKR 480 • Perfume PKR 400">05 Office Desire</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Dedicated 3D Pedestal Bottle Stage (All 10 Bottles Auto-Switch) -->
+          <div class="hero-stage-3d" aria-label="3D Bottle Showcase">
+            <div class="hero-3d-aura" aria-hidden="true"></div>
+            <div class="hero-3d-pedestal" aria-hidden="true"></div>
+            <div class="hero-3d-shadow" aria-hidden="true"></div>
+
+            <img src="./assets/bottle-3d-supreme.png" alt="AROMA HOUSE Aroma Supreme" class="hero-3d-bottle active" data-name="Aroma Supreme" data-price="Attar PKR 260 • Perfume PKR 340">
+            <img src="./assets/bottle-3d-sacred.png" alt="AROMA HOUSE Aroma Sacred" class="hero-3d-bottle" data-name="Aroma Sacred" data-price="Attar PKR 340 • Perfume PKR 360">
+            <img src="./assets/bottle-3d-silver-mist.png" alt="AROMA HOUSE Aroma Silver Mist" class="hero-3d-bottle" data-name="Aroma Silver Mist" data-price="Attar PKR 290 • Perfume PKR 350">
+            <img src="./assets/bottle-3d-ispahan.png" alt="AROMA HOUSE Aroma Ispahan" class="hero-3d-bottle" data-name="Aroma Ispahan" data-price="Attar PKR 510 • Perfume PKR 400">
+            <img src="./assets/bottle-3d-office-desire.png" alt="AROMA HOUSE Aroma Office Desire" class="hero-3d-bottle" data-name="Aroma Office Desire" data-price="Attar PKR 480 • Perfume PKR 400">
+            <img src="./assets/bottle-3d-aventus.png" alt="AROMA HOUSE Aroma Aventus" class="hero-3d-bottle" data-name="Aroma Aventus" data-price="Attar PKR 680 • Perfume PKR 450">
+            <img src="./assets/bottle-3d-dunhil-noir.png" alt="AROMA HOUSE Aroma Dunhil Noir" class="hero-3d-bottle" data-name="Aroma Dunhil Noir" data-price="Attar PKR 340 • Perfume PKR 360">
+            <img src="./assets/bottle-3d-maracuja.png" alt="AROMA HOUSE Aroma Maracuja Impression" class="hero-3d-bottle" data-name="Aroma Maracuja Impression" data-price="Attar PKR 690 • Perfume PKR 450">
+            <img src="./assets/bottle-3d-flora.png" alt="AROMA HOUSE Aroma Flora" class="hero-3d-bottle" data-name="Aroma Flora" data-price="Attar PKR 370 • Perfume PKR 370">
+            <img src="./assets/bottle-3d-sports.png" alt="AROMA HOUSE Aroma Sports" class="hero-3d-bottle" data-name="Aroma Sports" data-price="Attar PKR 480 • Perfume PKR 400">
           </div>
         </div>
       </div>
@@ -427,6 +419,9 @@
           </p>
           <p class="footer-contact-item">
             <a href="mailto:info@aromahousepk.com">info@aromahousepk.com</a>
+          </p>
+          <p class="footer-contact-item" style="margin-top: 8px;">
+            <a href="tel:+923096539946">0309 6539946</a>
           </p>
           <p class="footer-contact-item" style="margin-top: 12px; font-size: 0.8rem; color: var(--text-muted);">
             Domain: aromahousepk.com

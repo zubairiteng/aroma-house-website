@@ -44,37 +44,76 @@ function initMobileNav() {
 }
 
 /**
- * Product Size Selector & Price Switcher
+ * Product Format (Attar / Perfume) & Size Selector Controller
  */
 function initSizeSelectors() {
   const cards = document.querySelectorAll('.fragrance-card, .product-card');
 
   cards.forEach(card => {
+    const formatButtons = card.querySelectorAll('.format-toggle-btn');
     const sizeButtons = card.querySelectorAll('.size-pill-btn, .size-btn');
     const priceDisplay = card.querySelector('.price-amount-highlight, .price-display-value');
     const selectedSizeLabel = card.querySelector('.current-size-label');
+    const selectedFormatLabel = card.querySelector('.current-format-label');
 
     if (!sizeButtons.length || !priceDisplay) return;
 
+    function getActiveFormat() {
+      const activeFmt = card.querySelector('.format-toggle-btn.active');
+      return activeFmt ? activeFmt.getAttribute('data-format') : 'attar';
+    }
+
+    function updateActiveSizeButton(btn) {
+      const format = getActiveFormat();
+      const targetSize = format === 'perfume'
+        ? (btn.getAttribute('data-perfume-size') || btn.getAttribute('data-size'))
+        : (btn.getAttribute('data-attar-size') || btn.getAttribute('data-size'));
+      const targetPrice = format === 'perfume'
+        ? (btn.getAttribute('data-perfume-price') || btn.getAttribute('data-price'))
+        : (btn.getAttribute('data-attar-price') || btn.getAttribute('data-price'));
+
+      sizeButtons.forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
+
+      if (targetPrice) priceDisplay.textContent = targetPrice;
+      if (selectedSizeLabel && targetSize) selectedSizeLabel.textContent = targetSize;
+      if (selectedFormatLabel) {
+        selectedFormatLabel.textContent = format === 'perfume' ? 'Perfume' : 'Attar';
+      }
+    }
+
+    if (formatButtons.length) {
+      formatButtons.forEach(fBtn => {
+        fBtn.addEventListener('click', () => {
+          const format = fBtn.getAttribute('data-format');
+          formatButtons.forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-pressed', 'false');
+          });
+          fBtn.classList.add('active');
+          fBtn.setAttribute('aria-pressed', 'true');
+
+          // Update size button labels for Attar (3/6/12 ml) vs Perfume (3/5/10 ml)
+          sizeButtons.forEach(sBtn => {
+            const label = format === 'perfume'
+              ? sBtn.getAttribute('data-perfume-size')
+              : sBtn.getAttribute('data-attar-size');
+            if (label) sBtn.textContent = label;
+          });
+
+          const currentActiveSize = card.querySelector('.size-pill-btn.active, .size-btn.active') || sizeButtons[0];
+          if (currentActiveSize) updateActiveSizeButton(currentActiveSize);
+        });
+      });
+    }
+
     sizeButtons.forEach(btn => {
       btn.addEventListener('click', () => {
-        const targetSize = btn.getAttribute('data-size');
-        const targetPrice = btn.getAttribute('data-price');
-
-        sizeButtons.forEach(b => {
-          b.classList.remove('active');
-          b.setAttribute('aria-pressed', 'false');
-        });
-        btn.classList.add('active');
-        btn.setAttribute('aria-pressed', 'true');
-
-        if (targetPrice) {
-          priceDisplay.textContent = targetPrice;
-        }
-
-        if (selectedSizeLabel) {
-          selectedSizeLabel.textContent = targetSize;
-        }
+        updateActiveSizeButton(btn);
       });
     });
   });

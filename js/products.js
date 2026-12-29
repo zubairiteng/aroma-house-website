@@ -1,169 +1,122 @@
 /**
  * AROMA HOUSE - Official Product & Price Master Record
- * Authoritative Price Source: Price List Aroma House.pdf
- * All verified prices strictly in Pakistani Rupees (PKR)
+ * Authoritative Price Source: AROMA HOUSE Official Attar & Perfume Price List PDF
+ * All prices strictly in Pakistani Rupees (PKR)
  */
 
 const AROMA_PRODUCTS = [
   {
-    id: "oud-supreme-elevation",
-    name: "OUD SUPREME ELEVATION",
-    category: "Elevation Series • Royal Reserve",
-    badge: "ROYAL RESERVE",
-    concentration: "Concentrated Perfume Oil / Attar",
-    featured: true,
-    visual: "./assets/aroma-supreme.jpg",
-    visualAlt: "AROMA HOUSE Aroma Supreme Luxury Attar Bottle",
-    prices: {
-      "3ml": 251,
-      "6ml": 371,
-      "12ml": 621
-    },
-    formattedPrices: {
-      "3ml": "PKR 251",
-      "6ml": "PKR 371",
-      "12ml": "PKR 621"
-    }
-  },
-  {
-    id: "silver-oud-elevation-v-2025",
-    name: "SILVER OUD ELEVATION V-2025",
-    category: "Elevation Series • Millésime 2025",
-    badge: "MILLÉSIME 2025",
-    concentration: "Concentrated Perfume Oil / Attar",
-    featured: true,
-    visual: "./assets/aroma-silver-mist.jpg",
-    visualAlt: "AROMA HOUSE Aroma Silver Mist Luxury Attar Bottle",
-    prices: {
-      "3ml": 281,
-      "6ml": 432,
-      "12ml": 743
-    },
-    formattedPrices: {
-      "3ml": "PKR 281",
-      "6ml": "PKR 432",
-      "12ml": "PKR 743"
-    }
-  },
-  {
-    id: "ghilaf-e-kaba-elevation",
-    name: "GHILAF-E-KABA ELEVATION",
-    category: "Elevation Series • Sacred Heritage",
-    badge: "SACRED HERITAGE",
-    concentration: "Concentrated Perfume Oil / Attar",
-    featured: true,
-    visual: "./assets/aroma-sacred.jpg",
-    visualAlt: "AROMA HOUSE Aroma Sacred Luxury Attar Bottle",
-    prices: {
-      "3ml": 335,
-      "6ml": 540,
-      "12ml": 959
-    },
-    formattedPrices: {
-      "3ml": "PKR 335",
-      "6ml": "PKR 540",
-      "12ml": "PKR 959"
-    }
-  },
-  {
-    id: "white-oud-elevation",
-    name: "WHITE OUD ELEVATION",
-    category: "Elevation Series • Best Seller",
-    badge: "BEST SELLER",
-    concentration: "Concentrated Perfume Oil / Attar",
-    featured: true,
+    id: "aroma-white",
+    name: "AROMA WHITE",
+    category: "Signature Collection",
+    badge: "SIGNATURE",
     visual: "./assets/white-oud-elevation.jpg",
-    visualAlt: "AROMA HOUSE White Oud Elevation Luxury Perfume Bottle",
-    prices: {
-      "3ml": 416,
-      "6ml": 702,
-      "12ml": 1283
-    },
-    formattedPrices: {
-      "3ml": "PKR 416",
-      "6ml": "PKR 702",
-      "12ml": "PKR 1,283"
-    }
+    visualAlt: "AROMA HOUSE Aroma White Attar Bottle",
+    attarPrices: { "3 ml": "PKR 420", "6 ml": "PKR 710", "12 ml": "PKR 1,290" },
+    perfumePrices: { "3 ml": "PKR 380", "5 ml": "PKR 430", "10 ml": "PKR 560" }
   },
   {
-    id: "oud-ispahan-elevation",
-    name: "OUD ISPAHAN ELEVATION",
-    category: "Elevation Series • Signature Blend",
+    id: "aroma-supreme",
+    name: "AROMA SUPREME",
+    category: "Royal Reserve",
+    badge: "ROYAL RESERVE",
+    visual: "./assets/aroma-supreme.jpg",
+    visualAlt: "AROMA HOUSE Aroma Supreme Attar Bottle",
+    attarPrices: { "3 ml": "PKR 260", "6 ml": "PKR 380", "12 ml": "PKR 630" },
+    perfumePrices: { "3 ml": "PKR 340", "5 ml": "PKR 360", "10 ml": "PKR 420" }
+  },
+  {
+    id: "aroma-sacred",
+    name: "AROMA SACRED",
+    category: "Sacred Heritage",
+    badge: "SACRED HERITAGE",
+    visual: "./assets/aroma-sacred.jpg",
+    visualAlt: "AROMA HOUSE Aroma Sacred Attar Bottle",
+    attarPrices: { "3 ml": "PKR 340", "6 ml": "PKR 540", "12 ml": "PKR 960" },
+    perfumePrices: { "3 ml": "PKR 360", "5 ml": "PKR 400", "10 ml": "PKR 490" }
+  },
+  {
+    id: "aroma-ispahan",
+    name: "AROMA ISPAHAN",
+    category: "Signature Blend",
     badge: "SIGNATURE BLEND",
-    concentration: "Concentrated Perfume Oil / Attar",
-    featured: true,
     visual: "./assets/aroma-ispahan.jpg",
-    visualAlt: "AROMA HOUSE Aroma Ispahan Luxury Attar Bottle",
-    prices: {
-      "3ml": 504,
-      "6ml": 878,
-      "12ml": 1634
-    },
-    formattedPrices: {
-      "3ml": "PKR 504",
-      "6ml": "PKR 878",
-      "12ml": "PKR 1,634"
-    }
-  }
-];
-
-const AROMA_SIGNATURE_EDITIONS = [
-  {
-    id: "aroma-office-desire",
-    name: "AROMA OFFICE DESIRE",
-    category: "Executive Collection",
-    badge: "EXECUTIVE",
-    concentration: "Concentrated Perfume Oil / Attar",
-    visual: "./assets/aroma-office-desire.jpg",
-    visualAlt: "AROMA HOUSE Aroma Office Desire Luxury Attar Bottle"
+    visualAlt: "AROMA HOUSE Aroma Ispahan Attar Bottle",
+    attarPrices: { "3 ml": "PKR 510", "6 ml": "PKR 880", "12 ml": "PKR 1,640" },
+    perfumePrices: { "3 ml": "PKR 400", "5 ml": "PKR 470", "10 ml": "PKR 630" }
   },
   {
-    id: "aroma-aventus",
-    name: "AROMA AVENTUS",
-    category: "Imperial Collection",
-    badge: "IMPERIAL",
-    concentration: "Concentrated Perfume Oil / Attar",
-    visual: "./assets/aroma-aventus.jpg",
-    visualAlt: "AROMA HOUSE Aroma Aventus Luxury Attar Bottle"
-  },
-  {
-    id: "aroma-dunhil-noir",
-    name: "AROMA DUNHIL NOIR",
-    category: "Nocturnal Collection",
-    badge: "NOIR RESERVE",
-    concentration: "Concentrated Perfume Oil / Attar",
-    visual: "./assets/aroma-dunhil-noir.jpg",
-    visualAlt: "AROMA HOUSE Aroma Dunhil Noir Luxury Attar Bottle"
-  },
-  {
-    id: "aroma-maracuja-impression",
-    name: "AROMA MARACUJA IMPRESSION",
-    category: "Exotic Impression",
-    badge: "LIMITED EDITION",
-    concentration: "Concentrated Perfume Oil / Attar",
-    visual: "./assets/aroma-maracuja-impression.jpg",
-    visualAlt: "AROMA HOUSE Aroma Maracuja Impression Luxury Attar Bottle"
+    id: "aroma-silver-mist",
+    name: "AROMA SILVER MIST",
+    category: "Mist Reserve",
+    badge: "SILVER MIST",
+    visual: "./assets/aroma-silver-mist.jpg",
+    visualAlt: "AROMA HOUSE Aroma Silver Mist Attar Bottle",
+    attarPrices: { "3 ml": "PKR 290", "6 ml": "PKR 440", "12 ml": "PKR 750" },
+    perfumePrices: { "3 ml": "PKR 350", "5 ml": "PKR 370", "10 ml": "PKR 450" }
   },
   {
     id: "aroma-flora",
     name: "AROMA FLORA",
     category: "Botanical Collection",
     badge: "BOTANICAL",
-    concentration: "Concentrated Perfume Oil / Attar",
     visual: "./assets/aroma-flora.jpg",
-    visualAlt: "AROMA HOUSE Aroma Flora Luxury Attar Bottle"
+    visualAlt: "AROMA HOUSE Aroma Flora Attar Bottle",
+    attarPrices: { "3 ml": "PKR 370", "6 ml": "PKR 610", "12 ml": "PKR 1,100" },
+    perfumePrices: { "3 ml": "PKR 370", "5 ml": "PKR 410", "10 ml": "PKR 520" }
   },
   {
     id: "aroma-sports",
     name: "AROMA SPORTS",
     category: "Active Fresh Collection",
     badge: "FRESH EDITION",
-    concentration: "Concentrated Perfume Oil / Attar",
     visual: "./assets/aroma-sports.jpg",
-    visualAlt: "AROMA HOUSE Aroma Sports Luxury Attar Bottle"
+    visualAlt: "AROMA HOUSE Aroma Sports Attar Bottle",
+    attarPrices: { "3 ml": "PKR 480", "6 ml": "PKR 810", "12 ml": "PKR 1,500" },
+    perfumePrices: { "3 ml": "PKR 400", "5 ml": "PKR 450", "10 ml": "PKR 610" }
+  },
+  {
+    id: "aroma-aventus",
+    name: "AROMA AVENTUS",
+    category: "Imperial Collection",
+    badge: "IMPERIAL",
+    visual: "./assets/aroma-aventus.jpg",
+    visualAlt: "AROMA HOUSE Aroma Aventus Attar Bottle",
+    attarPrices: { "3 ml": "PKR 680", "6 ml": "PKR 1,220", "12 ml": "PKR 2,310" },
+    perfumePrices: { "3 ml": "PKR 450", "5 ml": "PKR 540", "10 ml": "PKR 770" }
+  },
+  {
+    id: "aroma-dunhil-noir",
+    name: "AROMA DUNHIL NOIR",
+    category: "Nocturnal Collection",
+    badge: "NOIR RESERVE",
+    visual: "./assets/aroma-dunhil-noir.jpg",
+    visualAlt: "AROMA HOUSE Aroma Dunhil Noir Attar Bottle",
+    attarPrices: { "3 ml": "PKR 340", "6 ml": "PKR 540", "12 ml": "PKR 950" },
+    perfumePrices: { "3 ml": "PKR 360", "5 ml": "PKR 390", "10 ml": "PKR 490" }
+  },
+  {
+    id: "aroma-office-desire",
+    name: "AROMA OFFICE DESIRE",
+    category: "Executive Collection",
+    badge: "EXECUTIVE",
+    visual: "./assets/aroma-office-desire.jpg",
+    visualAlt: "AROMA HOUSE Aroma Office Desire Attar Bottle",
+    attarPrices: { "3 ml": "PKR 480", "6 ml": "PKR 810", "12 ml": "PKR 1,500" },
+    perfumePrices: { "3 ml": "PKR 400", "5 ml": "PKR 450", "10 ml": "PKR 610" }
+  },
+  {
+    id: "aroma-maracuja-impression",
+    name: "AROMA MARACUJA IMPRESSION",
+    category: "Exotic Impression",
+    badge: "LIMITED EDITION",
+    visual: "./assets/aroma-maracuja-impression.jpg",
+    visualAlt: "AROMA HOUSE Aroma Maracuja Impression Attar Bottle",
+    attarPrices: { "3 ml": "PKR 690", "6 ml": "PKR 1,250", "12 ml": "PKR 2,370" },
+    perfumePrices: { "3 ml": "PKR 450", "5 ml": "PKR 540", "10 ml": "PKR 790" }
   }
 ];
 
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { AROMA_PRODUCTS, AROMA_SIGNATURE_EDITIONS };
+  module.exports = { AROMA_PRODUCTS };
 }

@@ -736,9 +736,11 @@ p:last-child {
   position: relative;
   width: 100%;
   aspect-ratio: 1 / 1;
-  background-color: #0A0A0A;
+  background-color: #080808;
   overflow: hidden;
   border-bottom: 1px solid var(--gold-border);
+  perspective: 1100px;
+  transform-style: preserve-3d;
 }
 
 .fragrance-card-media img {
@@ -746,11 +748,27 @@ p:last-child {
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.4s ease;
+  transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) scale(var(--sc, 1));
+  transition: transform 0.22s ease-out;
+  will-change: transform;
+}
+
+.fragrance-card-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(226, 199, 133, 0.12), transparent 55%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.fragrance-card:hover .fragrance-card-media::after {
+  opacity: 1;
 }
 
 .fragrance-card:hover .fragrance-card-media img {
-  transform: scale(1.04);
+  --sc: 1.045;
 }
 
 .fragrance-card-badge {

@@ -10,8 +10,8 @@ const AROMA_PRODUCTS = [
     name: "AROMA WHITE",
     category: "Signature Collection",
     badge: "SIGNATURE",
-    visual: "./assets/white-oud-elevation.jpg",
-    visualAlt: "AROMA HOUSE Aroma White Attar Bottle",
+    visual: "./assets/aroma-white-placeholder.jpg",
+    visualAlt: "AROMA HOUSE Aroma White Official Brand Plate",
     attarPrices: { "3 ml": "PKR 420", "6 ml": "PKR 710", "12 ml": "PKR 1,290" },
     perfumePrices: { "3 ml": "PKR 380", "5 ml": "PKR 430", "10 ml": "PKR 560" }
   },

@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileNav();
   initSizeSelectors();
   initFullscreenHeroSlideshow();
+  init3DBottleTilt();
 });
 
 /**
@@ -194,4 +195,37 @@ function initFullscreenHeroSlideshow() {
 
   // Initialize auto-rotation
   startTimer();
+}
+
+/**
+ * Interactive 3D Perspective Tilt for Product Bottle Cards
+ */
+function init3DBottleTilt() {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const mediaFrames = document.querySelectorAll('.fragrance-card-media');
+
+  mediaFrames.forEach(frame => {
+    const img = frame.querySelector('img');
+    if (!img) return;
+
+    frame.addEventListener('mousemove', (e) => {
+      const rect = frame.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width;
+      const y = (e.clientY - rect.top) / rect.height;
+      const ry = (x - 0.5) * 14;
+      const rx = (0.5 - y) * 14;
+
+      img.style.setProperty('--rx', `${rx.toFixed(2)}deg`);
+      img.style.setProperty('--ry', `${ry.toFixed(2)}deg`);
+      img.style.setProperty('--sc', '1.05');
+      frame.style.setProperty('--mx', `${(x * 100).toFixed(1)}%`);
+      frame.style.setProperty('--my', `${(y * 100).toFixed(1)}%`);
+    });
+
+    frame.addEventListener('mouseleave', () => {
+      img.style.setProperty('--rx', '0deg');
+      img.style.setProperty('--ry', '0deg');
+      img.style.setProperty('--sc', '1');
+    });
+  });
 }

@@ -134,7 +134,7 @@ function initSizeSelectors() {
  * Cycles smoothly through all 10 real AROMA HOUSE bottles with 3D entrance
  */
 function initFullscreenHeroSlideshow() {
-  const slides = document.querySelectorAll('.hero-3d-bottle, .hero-bg-slide');
+  const slides = document.querySelectorAll('.hero-3d-pair, .hero-3d-bottle, .hero-bg-slide');
   const pills = document.querySelectorAll('.slide-pill-trigger');
   const titleDisplay = document.getElementById('hero-active-title');
   const priceDisplay = document.getElementById('hero-active-price');

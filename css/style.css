@@ -557,23 +557,43 @@ p:last-child {
   pointer-events: none;
 }
 
-.hero-3d-bottle {
+.hero-3d-bottle,
+.hero-3d-pair {
   position: absolute;
   bottom: 42px;
-  max-height: calc(100% - 54px);
-  max-width: 85%;
-  width: auto;
-  height: auto;
-  object-fit: contain;
+  height: calc(100% - 54px);
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 18px;
   z-index: 4;
   opacity: 0;
   pointer-events: none;
-  filter: drop-shadow(0 22px 32px rgba(0, 0, 0, 0.85));
-  transform: translateY(10px) scale(0.92) rotateY(-12deg);
+  transform: translateY(10px) scale(0.92) rotateY(-10deg);
   transition: opacity 0.65s ease, transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.hero-3d-bottle.active {
+.hero-3d-pair img {
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 22px 30px rgba(0, 0, 0, 0.88));
+}
+
+.hero-3d-pair .pair-attar {
+  max-height: 88%;
+  transform: translateY(-2px);
+}
+
+.hero-3d-pair .pair-perfume {
+  max-height: 98%;
+  transform: translateY(-6px);
+}
+
+.hero-3d-bottle.active,
+.hero-3d-pair.active {
   opacity: 1;
   pointer-events: auto;
   transform: translateY(0) scale(1) rotateY(0deg);

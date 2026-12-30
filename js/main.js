@@ -85,6 +85,13 @@ function initSizeSelectors() {
       if (selectedFormatLabel) {
         selectedFormatLabel.textContent = format === 'perfume' ? 'Perfume' : 'Attar';
       }
+
+      // Sync Order Now link with selected format & size
+      const orderLink = card.querySelector('.order-now-link');
+      if (orderLink) {
+        const pid = orderLink.getAttribute('data-product');
+        orderLink.setAttribute('href', `./order.html?product=${pid}&format=${format}&size=${encodeURIComponent(targetSize)}`);
+      }
     }
 
     if (formatButtons.length) {

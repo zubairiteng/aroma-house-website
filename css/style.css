@@ -1173,6 +1173,108 @@ p:last-child {
 }
 
 /* ==========================================================================
+   ORDER PAGE (order.html)
+   ========================================================================== */
+.order-layout-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.order-summary-card,
+.order-form-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-md);
+  padding: 28px;
+}
+
+.order-product-preview {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background-color: #080808;
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.order-product-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.order-form-group {
+  margin-bottom: 18px;
+}
+
+.order-form-label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  margin-bottom: 8px;
+}
+
+.order-form-input,
+.order-form-select,
+.order-form-textarea {
+  width: 100%;
+  padding: 12px 14px;
+  background-color: #101010;
+  border: 1px solid rgba(198, 166, 100, 0.28);
+  border-radius: var(--radius-sm);
+  color: var(--text-white);
+  font-family: var(--font-family);
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease;
+}
+
+.order-form-input:focus,
+.order-form-select:focus,
+.order-form-textarea:focus {
+  outline: none;
+  border-color: var(--gold-light);
+}
+
+.order-total-box {
+  background-color: #101010;
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-sm);
+  padding: 16px 18px;
+  margin: 20px 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.order-confirmation-box {
+  display: none;
+  background-color: rgba(198, 166, 100, 0.08);
+  border: 1px solid var(--gold-primary);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  margin-top: 20px;
+}
+
+.order-confirmation-box.visible {
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .order-layout-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
    RESPONSIVE MEDIA QUERIES
    ========================================================================== */
 @media (max-width: 900px) {

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Place Order | AROMA HOUSE</title>
+  <meta name="description" content="Select your AROMA HOUSE Attar or Perfume volume and place your order directly via WhatsApp.">
+  <link rel="canonical" href="https://aromahousepk.com/order.html">
+  <link rel="icon" type="image/png" href="./assets/aroma-favicon.png">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- Accessible Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Announcement Ticker -->
+  <aside class="announcement-bar" aria-label="Brand Announcement">
+    AROMA HOUSE <span>✦</span> 100% PURE CONCENTRATED ATTAR &amp; PERFUME <span>✦</span> OFFICIAL PKR PRICING
+  </aside>
+
+  <!-- Global Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="./index.html" class="brand-link" aria-label="AROMA HOUSE Home">
+          <img src="./assets/aroma-logo.png" alt="AROMA HOUSE" class="brand-logo-header">
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="./index.html" class="nav-link">Home</a></li>
+            <li><a href="./collection.html" class="nav-link">Collection &amp; Prices</a></li>
+            <li><a href="./about.html" class="nav-link">About</a></li>
+            <li><a href="./contact.html" class="nav-link">Contact</a></li>
+          </ul>
+          <a href="./collection.html" class="header-cta-btn">Catalog</a>
+        </nav>
+
+        <button type="button" class="mobile-nav-toggle" aria-expanded="false" aria-controls="mobile-nav-menu" aria-label="Toggle navigation menu">
+          <span class="hamburger-icon">
+            <span class="hamburger-line line-1"></span>
+            <span class="hamburger-line line-2"></span>
+            <span class="hamburger-line line-3"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav-menu" class="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <ul class="mobile-nav-links">
+      <li><a href="./index.html" class="mobile-nav-link">Home</a></li>
+      <li><a href="./collection.html" class="mobile-nav-link">Collection &amp; Prices</a></li>
+      <li><a href="./about.html" class="mobile-nav-link">About</a></li>
+      <li><a href="./contact.html" class="mobile-nav-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <section class="section" style="padding-top: 56px;">
+      <div class="container">
+        <div class="section-title-wrap">
+          <div class="overline-badge">Direct Order</div>
+          <h1 class="section-heading-epic">Complete Your Order</h1>
+          <p class="section-desc-epic">
+            Review your selected fragrance, choose Attar or Perfume volume, and send your order directly to our WhatsApp (0309 6539946).
+          </p>
+        </div>
+
+        <div class="order-layout-grid">
+          <!-- Left: Selected Product Preview -->
+          <div class="order-summary-card">
+            <div class="order-product-preview">
+              <img id="order-preview-img" src="./assets/aroma-supreme.jpg" alt="Selected AROMA HOUSE Bottle">
+            </div>
+            <span class="fragrance-card-category" id="order-preview-cat">Royal Reserve • Concentrated Attar</span>
+            <h2 id="order-preview-name" style="margin-top: 6px; margin-bottom: 12px;">AROMA SUPREME</h2>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0;">
+              Unit Price: <strong id="order-unit-price" style="color: var(--gold-light);">PKR 260 (3 ml)</strong>
+            </p>
+          </div>
+
+          <!-- Right: Order Configuration & Customer Details Form -->
+          <div class="order-form-card">
+            <form id="aroma-order-form">
+              <div class="order-form-group">
+                <label class="order-form-label" for="order-product-select">Select Fragrance</label>
+                <select id="order-product-select" class="order-form-select"></select>
+              </div>
+
+              <div class="order-form-group">
+                <span class="order-form-label">Select Format</span>
+                <div class="format-toggle-row" role="group" aria-label="Select Format">
+                  <button type="button" class="format-toggle-btn order-format-btn active" data-format="attar" aria-pressed="true">Attar</button>
+                  <button type="button" class="format-toggle-btn order-format-btn" data-format="perfume" aria-pressed="false">Perfume</button>
+                </div>
+              </div>
+
+              <div class="order-form-group">
+                <span class="order-form-label">Select Volume</span>
+                <div class="size-picker-buttons" role="group" aria-label="Select Volume">
+                  <button type="button" class="size-pill-btn order-size-btn active" data-size="3 ml" aria-pressed="true">3 ml</button>
+                  <button type="button" class="size-pill-btn order-size-btn" data-size="6 ml" aria-pressed="false">6 ml</button>
+                  <button type="button" class="size-pill-btn order-size-btn" data-size="12 ml" aria-pressed="false">12 ml</button>
+                </div>
+              </div>
+
+              <div class="order-form-group">
+                <label class="order-form-label" for="order-quantity">Quantity</label>
+                <input type="number" id="order-quantity" class="order-form-input" value="1" min="1" max="50" required>
+              </div>
+
+              <div class="order-form-group">
+                <label class="order-form-label" for="cust-name">Full Name</label>
+                <input type="text" id="cust-name" class="order-form-input" placeholder="Enter your full name" required>
+              </div>
+
+              <div class="order-form-group">
+                <label class="order-form-label" for="cust-phone">Mobile / WhatsApp Number</label>
+                <input type="tel" id="cust-phone" class="order-form-input" placeholder="e.g. 0300 1234567" required>
+              </div>
+
+              <div class="order-form-group">
+                <label class="order-form-label" for="cust-city">City</label>
+                <input type="text" id="cust-city" class="order-form-input" placeholder="e.g. Lahore, Karachi, Islamabad" required>
+              </div>
+
+              <div class="order-form-group">
+                <label class="order-form-label" for="cust-address">Complete Delivery Address</label>
+                <textarea id="cust-address" class="order-form-textarea" rows="3" placeholder="House/Flat no, Street, Sector/Area" required></textarea>
+              </div>
+
+              <div class="order-form-group">
+                <label class="order-form-label" for="cust-notes">Order Notes (Optional)</label>
+                <input type="text" id="cust-notes" class="order-form-input" placeholder="Any delivery instructions">
+              </div>
+
+              <div class="order-total-box">
+                <div>
+                  <div style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted);">Product Subtotal</div>
+                  <div style="font-size: 0.78rem; color: var(--text-secondary);">Delivery charges confirmed on WhatsApp by city</div>
+                </div>
+                <div id="order-total-price" style="font-size: 1.4rem; font-weight: 800; color: var(--gold-light);">PKR 260</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px 24px;">
+                Confirm &amp; Send Order on WhatsApp
+              </button>
+            </form>
+
+            <!-- Confirmation Box -->
+            <div id="order-confirmation-box" class="order-confirmation-box" role="status" aria-live="polite">
+              <div style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold-light); font-weight: 700; margin-bottom: 6px;">
+                Order Prepared • Ref: <span id="confirm-order-id">AH-000000</span>
+              </div>
+              <p id="confirm-order-summary" style="color: var(--text-white); font-weight: 600; margin-bottom: 12px;"></p>
+              <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 14px;">
+                If WhatsApp did not open automatically, click below to send your order to <strong>0309 6539946</strong>:
+              </p>
+              <a id="confirm-wa-link" href="#" target="_blank" rel="noopener" class="btn btn-primary">
+                Open WhatsApp to Complete Order
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main-grid">
+        <div>
+          <img src="./assets/aroma-logo.png" alt="AROMA HOUSE" class="brand-logo-footer">
+          <p class="footer-bio-text">
+            Bespoke artisanal attars and perfumes presented with disciplined formulation, verified PKR pricing, and transparent volume editions.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-nav-list">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./collection.html">Collection &amp; Prices</a></li>
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./contact.html">Contact &amp; Inquiries</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Official Inquiries</h4>
+          <p class="footer-contact-item" style="margin-bottom: 12px;">
+            Direct inquiries, catalog questions, and orders:
+          </p>
+          <p class="footer-contact-item">
+            <a href="mailto:info@aromahousepk.com">info@aromahousepk.com</a>
+          </p>
+          <p class="footer-contact-item" style="margin-top: 8px;">
+            <a href="tel:+923096539946">0309 6539946</a>
+          </p>
+          <p class="footer-contact-item" style="margin-top: 14px; font-size: 0.82rem; color: var(--text-muted);">
+            Domain: aromahousepk.com
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div class="footer-copy">
+          &copy; AROMA HOUSE. All rights reserved.
+        </div>
+        <div class="footer-badge-note">
+          Authoritative Pakistani Rupee (PKR) Price Schedule
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/products.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/order.js"></script>
+</body>
+</html>

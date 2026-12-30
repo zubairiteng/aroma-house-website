@@ -98,6 +98,15 @@ function initSizeSelectors() {
           fBtn.classList.add('active');
           fBtn.setAttribute('aria-pressed', 'true');
 
+          // Swap card bottle image between Attar and Perfume when available
+          const cardImg = card.querySelector('.fragrance-card-media img');
+          if (cardImg) {
+            const nextImg = format === 'perfume'
+              ? cardImg.getAttribute('data-perfume-img')
+              : cardImg.getAttribute('data-attar-img');
+            if (nextImg) cardImg.setAttribute('src', nextImg);
+          }
+
           // Update size button labels for Attar (3/6/12 ml) vs Perfume (3/5/10 ml)
           sizeButtons.forEach(sBtn => {
             const label = format === 'perfume'
